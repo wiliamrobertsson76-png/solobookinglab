@@ -2478,7 +2478,35 @@
       "lastError": "TypeError: Cannot read properties of undefined (reading 'filter')",
       "error": "TypeError: Cannot read properties of undefined (reading 'filter')",
       "diedAt": "2026-12-01T22:48:11.510Z"
+    },
+    {
+      "id": 680,
+      "task": "check-links",
+      "priority": 90,
+      "idempotencyKey": "check-links:2026-12-03",
+      "payload": {},
+      "status": "dead",
+      "attempts": 3,
+      "createdAt": "2026-12-03T03:57:37.746Z",
+      "leasedAt": "2026-12-03T03:57:37.755Z",
+      "lastError": "TypeError: reg.programs is not iterable",
+      "error": "TypeError: reg.programs is not iterable",
+      "diedAt": "2026-12-03T03:57:37.756Z"
+    },
+    {
+      "id": 682,
+      "task": "kpi-snapshot",
+      "priority": 60,
+      "idempotencyKey": "kpi-snapshot:2026-12-03",
+      "payload": {},
+      "status": "dead",
+      "attempts": 3,
+      "createdAt": "2026-12-03T03:57:37.748Z",
+      "leasedAt": "2026-12-03T03:57:37.762Z",
+      "lastError": "TypeError: Cannot read properties of undefined (reading 'filter')",
+      "error": "TypeError: Cannot read properties of undefined (reading 'filter')",
+      "diedAt": "2026-12-03T03:57:37.763Z"
     }
   ],
-  "seq": 679
+  "seq": 686
 }
