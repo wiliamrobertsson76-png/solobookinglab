@@ -2320,3 +2320,26 @@
 {"ts":"2026-12-09T18:00:01.374Z","jobId":"site-qa","level":"INFO","message":"site QA OK"}
 {"ts":"2026-12-09T18:00:01.377Z","jobId":"site-qa","level":"INFO","message":"site QA OK (11 pages, 4 warnings) (6ms)"}
 {"ts":"2026-12-09T18:00:01.380Z","jobId":"heartbeat","level":"INFO","message":"heartbeat written (1ms)"}
+{"ts":"2026-12-10T19:51:16.832Z","jobId":"links","level":"INFO","message":"registry OK"}
+{"ts":"2026-12-10T19:51:16.835Z","jobId":"site-qa","level":"INFO","message":"site QA OK"}
+{"ts":"2026-12-10T19:51:16.899Z","jobId":"links","level":"INFO","message":"registry OK"}
+{"ts":"2026-12-10T19:51:16.900Z","jobId":"check-links","level":"ERROR","message":"reg.programs is not iterable"}
+{"ts":"2026-12-10T19:51:16.900Z","jobId":729,"level":"WARN","message":"job retry scheduled (attempt 1): TypeError: reg.programs is not iterable"}
+{"ts":"2026-12-10T19:51:16.902Z","jobId":"links","level":"INFO","message":"registry OK"}
+{"ts":"2026-12-10T19:51:16.903Z","jobId":"check-links","level":"ERROR","message":"reg.programs is not iterable"}
+{"ts":"2026-12-10T19:51:16.903Z","jobId":729,"level":"WARN","message":"job retry scheduled (attempt 2): TypeError: reg.programs is not iterable"}
+{"ts":"2026-12-10T19:51:16.905Z","jobId":"links","level":"INFO","message":"registry OK"}
+{"ts":"2026-12-10T19:51:16.905Z","jobId":"check-links","level":"ERROR","message":"reg.programs is not iterable"}
+{"ts":"2026-12-10T19:51:16.905Z","jobId":729,"level":"ERROR","message":"job dead-lettered: TypeError: reg.programs is not iterable"}
+{"ts":"2026-12-10T19:51:16.910Z","jobId":"site-qa","level":"INFO","message":"site QA OK"}
+{"ts":"2026-12-10T19:51:16.910Z","jobId":"site-qa","level":"INFO","message":"site QA OK (11 pages, 4 warnings) (3ms)"}
+{"ts":"2026-12-10T19:51:16.914Z","jobId":"kpi-snapshot","level":"ERROR","message":"Cannot read properties of undefined (reading 'filter')"}
+{"ts":"2026-12-10T19:51:16.914Z","jobId":731,"level":"WARN","message":"job retry scheduled (attempt 1): TypeError: Cannot read properties of undefined (reading 'filter')"}
+{"ts":"2026-12-10T19:51:16.916Z","jobId":"kpi-snapshot","level":"ERROR","message":"Cannot read properties of undefined (reading 'filter')"}
+{"ts":"2026-12-10T19:51:16.917Z","jobId":731,"level":"WARN","message":"job retry scheduled (attempt 2): TypeError: Cannot read properties of undefined (reading 'filter')"}
+{"ts":"2026-12-10T19:51:16.918Z","jobId":"kpi-snapshot","level":"ERROR","message":"Cannot read properties of undefined (reading 'filter')"}
+{"ts":"2026-12-10T19:51:16.919Z","jobId":731,"level":"ERROR","message":"job dead-lettered: TypeError: Cannot read properties of undefined (reading 'filter')"}
+{"ts":"2026-12-10T19:51:16.921Z","jobId":"heartbeat","level":"INFO","message":"heartbeat written (1ms)"}
+{"ts":"2026-12-10T19:51:16.974Z","jobId":"site-qa","level":"INFO","message":"site QA OK"}
+{"ts":"2026-12-10T19:51:16.977Z","jobId":"site-qa","level":"INFO","message":"site QA OK (11 pages, 4 warnings) (5ms)"}
+{"ts":"2026-12-10T19:51:16.980Z","jobId":"heartbeat","level":"INFO","message":"heartbeat written (1ms)"}
